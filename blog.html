@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stay updated with the latest insights, tutorials, and research in LoRA technology, AI model optimization, and machine learning efficiency from LoRAKontext experts.">
+    <meta name="keywords" content="LoRA blog, AI research, machine learning tutorials, model optimization, context window, transformer insights, ML efficiency">
+    <meta name="author" content="LoRAKontext">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="LoRA Blog - AI Insights & Research | LoRAKontext">
+    <meta property="og:description" content="Expert insights on LoRA technology, AI model optimization, and machine learning efficiency. Latest research and practical tutorials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lorakontext.com/blog.html">
+    <meta property="og:image" content="https://lorakontext.com/images/blog-og.jpg">
+    
+    <title>LoRA Blog - AI Insights & Research | LoRAKontext</title>
+    
+    <link rel="canonical" href="https://lorakontext.com/blog.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <script defer data-domain="lorakontext.com" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "LoRAKontext Blog",
+        "description": "Expert insights on LoRA technology and AI model optimization",
+        "url": "https://lorakontext.com/blog.html",
+        "publisher": {
+            "@type": "Organization",
+            "name": "LoRAKontext",
+            "url": "https://lorakontext.com"
+        },
+        "blogPost": [
+            {
+                "@type": "BlogPosting",
+                "headline": "Understanding LoRA: The Future of Efficient AI Training",
+                "description": "A comprehensive guide to Low-Rank Adaptation and its revolutionary impact on machine learning efficiency.",
+                "datePublished": "2024-06-15",
+                "author": {
+                    "@type": "Person",
+                    "name": "Dr. Alex Chen"
+                }
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html">LoRAKontext</a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link active">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>LoRA Research & Insights</h1>
+                    <p class="page-hero-subtitle">Stay ahead with the latest developments in Low-Rank Adaptation, AI optimization, and machine learning efficiency.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-featured">
+            <div class="container">
+                <h2>Featured Article</h2>
+                <article class="featured-post">
+                    <div class="featured-post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Research</span>
+                            <span class="post-date">June 15, 2024</span>
+                        </div>
+                        <h3>Understanding LoRA: The Future of Efficient AI Training</h3>
+                        <p class="post-excerpt">Low-Rank Adaptation (LoRA) is revolutionizing how we approach large language model training. This comprehensive guide explores the mathematical foundations, practical implementations, and real-world impact of LoRA technology in making AI more accessible and cost-effective.</p>
+                        <div class="post-author">
+                            <div class="author-avatar">👨‍💻</div>
+                            <div class="author-info">
+                                <div class="author-name">Dr. Alex Chen</div>
+                                <div class="author-role">Chief Technology Officer</div>
+                            </div>
+                        </div>
+                        <a href="blog-understanding-lora.html" class="btn btn-primary">Read Article</a>
+                    </div>
+                    <div class="featured-post-image">
+                        <div class="post-image-placeholder">
+                            <div class="image-content">
+                                <div class="lora-diagram">
+                                    <div class="matrix-visual">
+                                        <div class="matrix original">W</div>
+                                        <div class="plus">+</div>
+                                        <div class="matrix decomp">A·B</div>
+                                        <div class="equals">=</div>
+                                        <div class="matrix result">W'</div>
+                                    </div>
+                                    <p class="diagram-label">LoRA Decomposition</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="blog-posts">
+            <div class="container">
+                <div class="blog-header">
+                    <h2>Latest Articles</h2>
+                    <div class="blog-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="research">Research</button>
+                        <button class="filter-btn" data-filter="tutorials">Tutorials</button>
+                        <button class="filter-btn" data-filter="case-studies">Case Studies</button>
+                        <button class="filter-btn" data-filter="industry">Industry</button>
+                    </div>
+                </div>
+
+                <div class="posts-grid">
+                    <article class="blog-post" data-category="tutorials">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">🔧</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Tutorial</span>
+                                <span class="post-date">June 10, 2024</span>
+                            </div>
+                            <h3><a href="blog-understanding-lora.html">Implementing LoRA with Hugging Face Transformers</a></h3>
+                            <p class="post-excerpt">Step-by-step guide to implementing LoRA fine-tuning using the PEFT library. Learn how to adapt GPT models efficiently with minimal code changes.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👩‍🔬</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Sarah Kim</div>
+                                    <div class="author-role">Head of Research</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">PyTorch</span>
+                                <span class="tag">PEFT</span>
+                                <span class="tag">GPT</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="research">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">📊</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Research</span>
+                                <span class="post-date">June 8, 2024</span>
+                            </div>
+                            <h3><a href="blog-qlora-comparison.html">QLoRA vs Standard LoRA: Performance Comparison</a></h3>
+                            <p class="post-excerpt">Comprehensive benchmarking study comparing QLoRA and standard LoRA across different model sizes and tasks. Discover which approach works best for your use case.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👨‍💼</div>
+                                <div class="author-info">
+                                    <div class="author-name">Michael Rodriguez</div>
+                                    <div class="author-role">VP of Engineering</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">QLoRA</span>
+                                <span class="tag">Benchmarking</span>
+                                <span class="tag">Performance</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="case-studies">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">🏢</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Case Study</span>
+                                <span class="post-date">June 5, 2024</span>
+                            </div>
+                            <h3><a href="blog-fintech-case-study.html">How FinTech Startup Reduced AI Training Costs by 98%</a></h3>
+                            <p class="post-excerpt">Real-world case study of a financial technology company that leveraged LoRA to build custom models for fraud detection while staying within budget constraints.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👩‍💻</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Emily Zhang</div>
+                                    <div class="author-role">Senior ML Engineer</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">FinTech</span>
+                                <span class="tag">Cost Reduction</span>
+                                <span class="tag">Fraud Detection</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="tutorials">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">🧠</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Tutorial</span>
+                                <span class="post-date">June 3, 2024</span>
+                            </div>
+                            <h3><a href="blog-qlora-comparison.html">Optimizing Context Windows with LoRA Attention</a></h3>
+                            <p class="post-excerpt">Advanced techniques for enhancing context window efficiency using LoRA-adapted attention mechanisms. Improve model understanding of longer sequences.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👩‍💻</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Emily Zhang</div>
+                                    <div class="author-role">Senior ML Engineer</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">Context Windows</span>
+                                <span class="tag">Attention</span>
+                                <span class="tag">Optimization</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="industry">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">🚀</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Industry</span>
+                                <span class="post-date">June 1, 2024</span>
+                            </div>
+                            <h3><a href="blog-fintech-case-study.html">The Rise of Parameter-Efficient Fine-Tuning in Enterprise AI</a></h3>
+                            <p class="post-excerpt">Analysis of how enterprise organizations are adopting LoRA and other PEFT methods to democratize AI capabilities while managing computational costs.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👨‍💻</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Alex Chen</div>
+                                    <div class="author-role">Chief Technology Officer</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">Enterprise</span>
+                                <span class="tag">PEFT</span>
+                                <span class="tag">Market Trends</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="blog-post" data-category="research">
+                        <div class="post-image">
+                            <div class="post-image-placeholder">
+                                <div class="image-icon">🔬</div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Research</span>
+                                <span class="post-date">May 28, 2024</span>
+                            </div>
+                            <h3><a href="blog-understanding-lora.html">DoRA: Weight-Decomposed Low-Rank Adaptation</a></h3>
+                            <p class="post-excerpt">Deep dive into the latest advancement in parameter-efficient fine-tuning. Learn how DoRA improves upon traditional LoRA by decomposing weights differently.</p>
+                            <div class="post-author">
+                                <div class="author-avatar">👩‍🔬</div>
+                                <div class="author-info">
+                                    <div class="author-name">Dr. Sarah Kim</div>
+                                    <div class="author-role">Head of Research</div>
+                                </div>
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">DoRA</span>
+                                <span class="tag">Research</span>
+                                <span class="tag">Innovation</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="pagination">
+                    <button class="pagination-btn prev" disabled>← Previous</button>
+                    <div class="pagination-numbers">
+                        <button class="pagination-number active">1</button>
+                        <button class="pagination-number">2</button>
+                        <button class="pagination-number">3</button>
+                        <span class="pagination-ellipsis">...</span>
+                        <button class="pagination-number">8</button>
+                    </div>
+                    <button class="pagination-btn next">Next →</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Stay Updated with LoRA Insights</h2>
+                    <p>Get the latest research, tutorials, and industry insights delivered to your inbox. Join our community of AI practitioners and researchers.</p>
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <p class="newsletter-disclaimer">We respect your privacy. Unsubscribe at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-topics">
+            <div class="container">
+                <h2>Explore Topics</h2>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <div class="topic-icon">🔧</div>
+                        <h3>Implementation Guides</h3>
+                        <p>Step-by-step tutorials for implementing LoRA across different frameworks and architectures.</p>
+                        <div class="topic-count">12 Articles</div>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">📊</div>
+                        <h3>Performance Analysis</h3>
+                        <p>Benchmarks, comparisons, and performance studies of various LoRA implementations.</p>
+                        <div class="topic-count">8 Articles</div>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">🏢</div>
+                        <h3>Enterprise Cases</h3>
+                        <p>Real-world case studies and enterprise implementations of LoRA technology.</p>
+                        <div class="topic-count">6 Articles</div>
+                    </div>
+                    <div class="topic-card">
+                        <div class="topic-icon">🔬</div>
+                        <h3>Research Papers</h3>
+                        <p>Latest research findings, novel approaches, and theoretical advances in LoRA.</p>
+                        <div class="topic-count">15 Articles</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LoRAKontext</h3>
+                    <p>Leading the future of efficient AI model adaptation and context optimization.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">LoRA Implementation</a></li>
+                        <li><a href="services.html">Model Fine-tuning</a></li>
+                        <li><a href="services.html">Context Optimization</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="mailto:contact@lorakontext.com">Email</a></li>
+                        <li><a href="https://github.com/lorakontext">GitHub</a></li>
+                        <li><a href="https://linkedin.com/company/lorakontext">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LoRAKontext. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <style>
+    .blog-featured {
+        padding: 60px 0;
+        background: var(--bg-primary);
+    }
+
+    .blog-featured h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+        color: var(--text-primary);
+        text-align: center;
+    }
+
+    .featured-post {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        background: var(--bg-card);
+        border-radius: var(--border-radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+        border: 1px solid var(--border-light);
+    }
+
+    .featured-post-content {
+        padding: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .featured-post-image {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-white);
+    }
+
+    .post-image-placeholder {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lora-diagram {
+        padding: 2rem;
+    }
+
+    .matrix-visual {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .matrix {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 1rem;
+        border-radius: var(--border-radius);
+        font-weight: 700;
+        min-width: 60px;
+        text-align: center;
+    }
+
+    .plus, .equals {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .diagram-label {
+        font-size: 0.9rem;
+        opacity: 0.9;
+        font-style: italic;
+    }
+
+    .post-meta {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        align-items: center;
+    }
+
+    .post-category {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: var(--text-white);
+        padding: 0.25rem 0.75rem;
+        border-radius: var(--border-radius);
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .post-date {
+        color: var(--text-light);
+        font-size: 0.9rem;
+    }
+
+    .featured-post h3 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        color: var(--text-primary);
+        line-height: 1.2;
+    }
+
+    .post-excerpt {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        font-size: 1.1rem;
+    }
+
+    .post-author {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .author-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+    }
+
+    .author-name {
+        font-weight: 600;
+        color: var(--text-primary);
+    }
+
+    .author-role {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+    }
+
+    .blog-posts {
+        padding: 80px 0;
+        background: var(--bg-secondary);
+    }
+
+    .blog-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 3rem;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .blog-header h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--text-primary);
+    }
+
+    .blog-filters {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .filter-btn {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+        padding: 0.5rem 1rem;
+        border-radius: var(--border-radius);
+        cursor: pointer;
+        transition: var(--transition);
+        font-weight: 500;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+        background: var(--primary-color);
+        color: var(--text-white);
+        border-color: var(--primary-color);
+    }
+
+    .posts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .blog-post {
+        background: var(--bg-card);
+        border-radius: var(--border-radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid var(--border-light);
+        transition: var(--transition);
+    }
+
+    .blog-post:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .blog-post .post-image {
+        height: 200px;
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-white);
+    }
+
+    .image-icon {
+        font-size: 4rem;
+    }
+
+    .post-content {
+        padding: 2rem;
+    }
+
+    .blog-post h3 {
+        margin-bottom: 1rem;
+    }
+
+    .blog-post h3 a {
+        color: var(--text-primary);
+        text-decoration: none;
+        font-size: 1.25rem;
+        font-weight: 600;
+        line-height: 1.3;
+    }
+
+    .blog-post h3 a:hover {
+        color: var(--primary-color);
+    }
+
+    .blog-post .post-excerpt {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    .blog-post .post-author {
+        margin-bottom: 1.5rem;
+    }
+
+    .blog-post .author-avatar {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+
+    .post-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .tag {
+        background: var(--bg-secondary);
+        color: var(--text-secondary);
+        padding: 0.25rem 0.5rem;
+        border-radius: var(--border-radius);
+        font-size: 0.8rem;
+        font-weight: 500;
+    }
+
+    .pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 3rem;
+    }
+
+    .pagination-btn {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+        padding: 0.75rem 1.5rem;
+        border-radius: var(--border-radius);
+        cursor: pointer;
+        transition: var(--transition);
+        font-weight: 500;
+    }
+
+    .pagination-btn:hover:not(:disabled) {
+        background: var(--primary-color);
+        color: var(--text-white);
+        border-color: var(--primary-color);
+    }
+
+    .pagination-btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+
+    .pagination-numbers {
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .pagination-number {
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+        padding: 0.5rem 0.75rem;
+        border-radius: var(--border-radius);
+        cursor: pointer;
+        transition: var(--transition);
+        min-width: 40px;
+        text-align: center;
+    }
+
+    .pagination-number:hover,
+    .pagination-number.active {
+        background: var(--primary-color);
+        color: var(--text-white);
+        border-color: var(--primary-color);
+    }
+
+    .pagination-ellipsis {
+        color: var(--text-light);
+        padding: 0 0.5rem;
+    }
+
+    .newsletter {
+        padding: 80px 0;
+        background: linear-gradient(135deg, var(--bg-dark), #1e293b);
+        color: var(--text-white);
+        text-align: center;
+    }
+
+    .newsletter-content h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+    .newsletter-content p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .newsletter-form {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .newsletter-form .form-group {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .newsletter-form input {
+        flex: 1;
+        padding: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: var(--border-radius);
+        background: rgba(255, 255, 255, 0.1);
+        color: var(--text-white);
+        font-size: 1rem;
+    }
+
+    .newsletter-form input::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    .newsletter-form input:focus {
+        outline: none;
+        border-color: var(--primary-color);
+    }
+
+    .newsletter-disclaimer {
+        font-size: 0.9rem;
+        opacity: 0.7;
+        margin: 0;
+    }
+
+    .blog-topics {
+        padding: 80px 0;
+        background: var(--bg-primary);
+    }
+
+    .blog-topics h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 3rem;
+        color: var(--text-primary);
+    }
+
+    .topics-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+
+    .topic-card {
+        background: var(--bg-card);
+        padding: 2rem;
+        border-radius: var(--border-radius-lg);
+        text-align: center;
+        border: 1px solid var(--border-light);
+        transition: var(--transition);
+        cursor: pointer;
+    }
+
+    .topic-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+        border-color: var(--primary-color);
+    }
+
+    .topic-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .topic-card h3 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: var(--text-primary);
+    }
+
+    .topic-card p {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .topic-count {
+        font-weight: 600;
+        color: var(--primary-color);
+    }
+
+    @media (max-width: 768px) {
+        .featured-post {
+            grid-template-columns: 1fr;
+        }
+
+        .featured-post-content {
+            padding: 2rem;
+        }
+
+        .featured-post h3 {
+            font-size: 1.5rem;
+        }
+
+        .blog-header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .blog-filters {
+            width: 100%;
+            justify-content: center;
+        }
+
+        .posts-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .newsletter-form .form-group {
+            flex-direction: column;
+        }
+
+        .pagination {
+            flex-wrap: wrap;
+        }
+
+        .pagination-numbers {
+            order: -1;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .topics-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .matrix-visual {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .plus, .equals {
+            transform: rotate(90deg);
+        }
+    }
+
+    @media (max-width: 480px) {
+        .blog-filters {
+            justify-content: flex-start;
+        }
+
+        .filter-btn {
+            font-size: 0.9rem;
+            padding: 0.4rem 0.8rem;
+        }
+
+        .pagination-numbers {
+            gap: 0.25rem;
+        }
+
+        .pagination-number {
+            padding: 0.4rem 0.6rem;
+            min-width: 35px;
+        }
+    }
+
+    /* Blog post filtering */
+    .blog-post[data-category] {
+        display: block;
+    }
+
+    .blog-post.hidden {
+        display: none;
+    }
+    </style>
+</body>
+</html>
